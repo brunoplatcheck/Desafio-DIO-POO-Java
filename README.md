@@ -1,152 +1,98 @@
-<h1> Desafio: Aprenda na Prática Programação Orientada a Objetos</h1>
+# Desafio DIO: Programação Orientada a Objetos em Java (Versão Interativa)
 
-<p align="center"> 📜 <a href="https://academiapme-my.sharepoint.com/:p:/g/personal/camila_cavalcante_dio_me/EaXyYOjBaFpZjkxhexMo5EcBKMEEAI5t5aHlsTjnBQJlUw?e=nxdB6C"> SLIDES APRESENTADO NO PROJETO </a> 📜 </P>
-<p> Sejam bem-vindos ao desafio: <strong>APRENDENDO NA PRÁTICA O PARADIGMA DE ORIENTAÇÃO A OBJETOS.</strong><br>Desafio este que tive a honra de co-criar com a plataforma de cursos online <strong><a href="https://web.digitalinnovation.one/">DIGITAL INNOVATION ONE</a></strong> 💛🧡 e disponibilizado de forma gratuita para a comunidade dos desenvolvedores Java.<br>
-    💎 O objetivo principal é colocar em prática umas das principais ferramentas da OO: <strong>ABSTRAÇÃO, ENCAPSULAMENTO, HERANÇA E POLIMORFISMO,</strong> através de um projeto Java. </p>
+Este projeto é a implementação aprimorada do desafio proposto pela **Digital Innovation One (DIO)** para a prática dos conceitos de Programação Orientada a Objetos (POO) em Java. A principal melhoria é a adição de uma interface de linha de comando (CLI) interativa para gerenciar Devs, Bootcamps, Cursos e Mentorias.
 
+## 🚀 Visão Geral do Projeto
 
+O objetivo principal deste desafio é aplicar os quatro pilares da POO: **Abstração, Encapsulamento, Herança e Polimorfismo**, através da criação de um sistema para gerenciamento de Bootcamps, Cursos, Mentorias e Devs. Agora, com a CLI, é possível:
 
-<h2>🛑 Pré-Requisitos</h2>
+*   **Criar e gerenciar Devs**.
+*   **Criar e gerenciar Bootcamps**.
+*   **Adicionar Cursos e Mentorias**.
+*   **Inscrever Devs em Bootcamps ou conteúdos específicos**.
+*   **Acompanhar o progresso dos Devs** nos conteúdos.
+*   **Visualizar o status completo de cada Dev**, incluindo conteúdos inscritos, concluídos e XP total.
 
-<p>
-✅ Conhecer a sintaxe da Java<br>
-✅ Java JDK 11<br>
-✅ IDE para desenvolvimento Java (usarei IntelliJ)<br>
-✅ Git<br>
-✅ Conta no GitHub<br>
-</p>
+### 💡 Conceitos Abordados
 
+*   **Abstração**: Modelagem do domínio de um Bootcamp, Cursos, Mentorias e Devs.
+*   **Encapsulamento**: Proteção dos dados e comportamentos das classes.
+*   **Herança**: Reuso de código através da criação de uma classe base `Conteudo`.
+*   **Polimorfismo**: Implementação de diferentes comportamentos para o método `calcularXp()` em `Curso` e `Mentoria`.
+*   **Coleções Java**: Utilização de `Set` para gerenciar listas de Devs, Bootcamps e Conteúdos, garantindo unicidade.
+*   **Interatividade CLI**: Implementação de um menu de console para interação com o usuário.
 
-<h2> 👣 Passo-a-Passo</h2>
+## 🛠️ Tecnologias Utilizadas
 
-<p>
-<strong>	1.</strong> Vamos ABSTRAIR o DOMÍNIO Bootcamp e MODELAR seus ATRIBUTOS E MÉTODOS <br>
-<strong>	2.</strong> Criaremos as CLASSES: Bootcamp, Cursos, Mentorias e Devs e vamos relaciona-las <br>
-<strong>	3.</strong> As CLASSES Curso, Mentoria e Devs também serão MODELADOS, ou seja, criaremos seus ATRIBUTOS E MÉTODOS <br> 
-<strong>	4.</strong> Para que o código fique mais legível e de fácil manutenção, iremos utilizar de algumas das ferramentas que o PARADIGMA DE ORIENTAÇÃO A OBJETOS (POO) nos oferece: ABSTRAÇÃO, ENCAPSULAMENTO, HERANÇA E POLIMORFISMO <br>
-<strong>	5.</strong> E para representar CLASSES que foram criadas e relacionadas, iremos transforma-las em OBJETOS<br>
-</p>
+*   **Linguagem**: Java 11 (ou superior)
+*   **IDE**: IntelliJ IDEA (recomendado, mas qualquer IDE Java serve)
+*   **Controle de Versão**: Git e GitHub
 
-----
+## 📂 Estrutura do Projeto
 
-<h2> 📚 Paradigma de Programação Orientado a Objetos (POO) </h2>
+```
+desafio-poo-dio/
+├── src/
+│   └── main/
+│       └── java/
+│           └── com/
+│               └── dio/
+│                   └── desafp/
+│                       ├── dominio/
+│                       │   ├── Bootcamp.java
+│                       │   ├── Conteudo.java
+│                       │   ├── Curso.java
+│                       │   ├── Dev.java
+│                       │   └── Mentoria.java
+│                       └── Main.java
+├── out/
+│   └── production/
+│       └── desafio-poo-dio/ (classes compiladas)
+├── README.md
+├── MANUAL_DE_TESTES.md
+└── .gitignore
+```
 
-<p>
-A visão de Orientação a Objetos (OO) é aquela de um mundo de objetos que interagem.<br>
-Este paradigma é um modelo de análise, projeto e programação baseado na aproximação entre o mundo real e o mundo virtual, através da criação e interação entre classes, atributos, métodos, objetos, entre outros.<br>
-São 4 os pilares principais do POO: ABSTRAÇÃO, ENCAPSULAMENTO, HERANÇA E POLIMORFISMO. 
-</p>
+## ⚙️ Como Executar o Projeto
 
+### Pré-requisitos
 
-<h3>🔺 ABSTRAÇÃO:</h3>
+Certifique-se de ter o Java Development Kit (JDK) 11 ou superior instalado em sua máquina.
 
-<p>
-Habilidade de concentrar-se nos aspectos essenciais de um domínio, ignorando características menos importantes ou acidentais. Nesse contexto, objetos são abstrações de entidades existentes no domínio em questão.</p>
+### Passos para Execução
 
-<h3>🔺 ENCAPSULAMENTO:</h3>
+1.  **Clone o repositório:**
+    ```bash
+    git clone https://github.com/cami-la/desafio-poo-dio.git
+    cd desafio-poo-dio
+    ```
 
-<p> Encapsular significa esconder a implementação dos objetos. O encapsulamento favorece principalmente dois aspectos de um sistema: a manutenção e a evolução.</p>
+2.  **Compile as classes Java:**
+    Navegue até a raiz do projeto `desafio-poo-dio` e execute o seguinte comando para compilar as classes:
+    ```bash
+    javac -d out/production/desafio-poo-dio src/main/java/com/dio/desafp/dominio/*.java src/main/java/com/dio/desafp/*.java
+    ```
 
-<h3>🔺 HERANÇA:</h3>
+3.  **Execute a aplicação:**
+    Após a compilação, execute a classe `Main`:
+    ```bash
+    java -cp out/production/desafio-poo-dio com.dio.desafp.Main
+    ```
 
-<p>Permite que você defina uma classe filha que reutiliza (herda), estende ou modifica o comportamento de uma classe pai. A classe cujos membros são herdados é chamada de classe base. A classe que herda os membros da classe base é chamada de classe derivada.</p>
+4.  **Interaja com o Menu CLI:**
+    A aplicação agora apresentará um menu interativo no terminal. Siga as opções para criar Devs, Bootcamps, adicionar conteúdos, inscrever Devs e visualizar seus status.
 
-<h3> 🔺 POLIMORFISMO:</h3>
+## 📝 Manual de Testes
 
-<p>Capacidade de um objeto poder ser referenciado de várias formas. Cuidado, polimorfismo não quer dizer que o objeto fica se transformando, muito pelo contrário, um objeto nasce de um tipo e morre daquele tipo, o que pode mudar é a maneira como nos referimos a ele. A capacidade de tratar objetos criados a partir das classes específicas como objetos de uma classe genérica é chamada de polimorfismo.</p>
-<br>
-<h2 align="center"> ‼️ CONCEITOS FUNDAMENTAIS POO ‼️ </h2>
-<p>
-<h3>🔻 DOMÍNIO:</h3> 
-Domínio da aplicação, também conhecida como camada de negócio ou de objetos de negócio, é aquela onde estão localizadas as classes que fazem parte do domínio do problema, ou seja, classes correspondentes a objetos que fazem parte da descrição do problema.
+Para detalhes sobre como testar a aplicação e os resultados esperados, consulte o arquivo `MANUAL_DE_TESTES.md`.
 
-<h3>🔻 CLASSE: </h3> 
-Um elemento do código que tem a função de representar objetos do mundo real. Dentro dela é comum declararmos atributos e métodos, que representam, respectivamente, as características e comportamentos desse objeto.
+## 🤝 Contribuição
 
-<h3>🔻 ATRIBUTO: </h3>
-Atributos são, basicamente, a estrutura de dados que vai representar a classe. Os atributos também são conhecidos como VARIÁVEL DE CLASSE, e podem ser divididos em dois tipos básicos: atributos de instância e de classe. 
+Este projeto foi desenvolvido como parte de um desafio educacional. Contribuições são bem-vindas para melhorias ou correções. Sinta-se à vontade para abrir `issues` ou enviar `pull requests`.
 
-<h3>🔻 VARIÁVEL: </h3>
-Uma “região de memória (do computador) previamente identificada cuja finalidade é armazenar os dados ou informações de um programa por um determinado espaço de tempo”.
+## 📄 Licença
 
-<h3>🔻 MÉTODO: </h3>
-Os métodos representam os estados e ações dos objetos e classes.
+Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes. (Não incluído neste momento, mas pode ser adicionado posteriormente).
 
-<h3>🔻 OBJETO: </h3>
-Em POO, objeto é um "molde" de uma determinada classe, que passa a existir a partir de uma instância da classe. A classe define o comportamento do objeto, usando atributos (propriedades) e métodos (ações).
-Objeto em ciência da computação, é uma referência a um local da memória que possui um valor. Um objeto pode ser uma variável, função, ou estrutura de dados. 
+---
 
-<h3>🔻 INSTÂNCIA: </h3>
-Uma instância de uma classe é um novo objeto criado dessa classe, com o operador new. Instanciar uma classe é criar um novo objeto do mesmo tipo dessa classe. Uma classe somente poderá ser utilizada após ser instanciada.
-
-</p>
-    
-------------
-<br>
-
-<h2> 🧮 Linguagem de Programação vs Paradigma de Linguagem de Programação</h2>
-
-<p>
-<h3> ✨ LINGUAGEM DE PROGRAMAÇÃO:</h3> 
-É uma linguagem formal que, através de uma série de instruções, permite que um programador escreva um conjunto de ordens, ações consecutivas, dados e algoritmos para criar programas que controlam o comportamento físico e lógico de uma máquina.<br>
-Seguem alguns exemplos de como as linguagens de programação podem ser classificadas:<br>
-<br>
-🔺 Nível de abstração:<br>
-Baixo Nível: Assembly<br>
-Médio Nível: C, C++, D, Objective C, etc.<br>
-Alto Nível: Java, C#, PHP, Javascript, etc.<br>
-Altíssimo Nível: Python, Ruby, Elixir, etc.<br>
-<br>
-🔺 Paradigma de programação:<br>
-Programação Estruturada: C, Pascal, Ada, etc.<br>
-Programação Orientada a Objetos: Java, C#, C++, Objective C, D, etc.<br>
-Programação Funcional: Lisp, Scheme, Erlang, Elixir, etc.<br>
-<br>
-🔺 Linguagens classificadas pela arquitetura da aplicação:<br>
-Desktop: C, C++, Object Pascal, Java, etc.<br>
-Web: PHP, Ruby, Javascript, Java, etc.<br>
-<br>
-🔺 Tipo de execução:<br>
-Linguagens compiladas: C, C++, Pascal, D, GO, etc.<br>
-Linguagens Interpretadas: Python, Ruby, PHP, Javascript, etc.<br>
-Linguagens Hibridas: Java, Erlang, Elixir, etc.<br>
-
-
-<h3> ✨ PARADIGMA DE LINGUAGEM DE PROGRAMAÇÃO</h3> 
-
-É um conjunto de características que podem ser utilizados para categorizar determinado grupo de linguagens. Um paradigma pode oferecer técnicas apropriadas para uma aplicação específica.<br>
-<br>
-<strong>PARADIGMAS PRINCIPAIS e SEUS SUBPARADIGMAS</strong><br>
-
-🔸 <strong>1. Paradigma Imperativo</strong><br>
-Neste paradigma, o programa descreve o processamento necessário para solucionar o problema. Assim, o paradigma imperativo é caracterizado por execução sequencial de instruções, pelo uso de variáveis que representam posições de memória e pelo uso de instruções de atribuição que alteram os valores dessas variáveis.<br>
-Vejamos alguns Subparadigmas do Paradigma Imperativo e exemplos linguagens de programação que adotam esses subparadigmas.<br>
-<br>
-🔸  1.1 Paradigma estruturado:  ALGOL 58 e ALGOL 60 <br>
-🔸  1.2 Paradigma concorrente: Java e Ada<br>
-🔸  1.3 Paradigma Orientado a Objetos: Smalltalk e Java<br>
-<br>
-🔹 <strong>2. Paradigma Declarativo</strong><br>
-Este paradigma é o modelo no qual os resultados são descritos, mas os passos para chegar aos resultados não são estabelecidos.<br>
-Vejamos alguns Subparadigmas do Paradigma Declarativo e exemplos linguagens de programação que adotam esses subparadigmas:<br>
-<br>
-🔹 2.1 Paradigma Funcional: Lisp e Haskell<br>
-🔹 2.2 Paradigma Lógico: Prolog<br>
-</p>
-
-<h2> 🤝 Contribuindo </h2>
-
-<p>
-Este repositório foi criado para fins de estudo, então contribua com ele.<br>
-Se te ajudei de alguma forma, ficarei feliz em saber. E caso você conheça alguém que se identidique com o conteúdo, não deixe de compatilhar.<br>
-<br>
-Se possível:<br>
-⭐️  Star o projeto<br>
-🐛 Encontrar e relatar issues<br>
-</p>
-
-
-
-------------
-
-Disponibilizado com ♥ por [cami-la](https://www.linkedin.com/in/cami-la/ "cami-la").
